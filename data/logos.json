@@ -16,12 +16,16 @@
 "src": "assets/logos/cc.png"
 },
 "cis-a2k": {
-"from": "https://icons.duckduckgo.com/ip3/cis-india.org.ico",
+"from": "https://cis-india.org/favicon.ico",
 "src": "assets/logos/cis-a2k.ico"
 },
 "framasoft": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Framasoft_Logo.svg/330px-Framasoft_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/framasoft.png"
+},
+"fsf": {
+"from": "https://static.fsf.org/fsforg/img/favicon.ico",
+"src": "assets/logos/fsf.ico"
 },
 "fsfe": {
 "from": "https://fsfe.org/graphics/touch-icon.png",
