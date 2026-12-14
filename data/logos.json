@@ -16,7 +16,7 @@
 "src": "assets/logos/cc.png"
 },
 "cis-a2k": {
-"from": "https://cis-india.org/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/cis-india.org.ico",
 "src": "assets/logos/cis-a2k.ico"
 },
 "framasoft": {
@@ -138,6 +138,10 @@
 "wmau": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/WMAU_2017_vertical_logo_%28colour%29.svg/330px-WMAU_2017_vertical_logo_%28colour%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/wmau.png"
+},
+"wmbd": {
+"from": "https://icons.duckduckgo.com/ip3/wikimedia.org.bd.ico",
+"src": "assets/logos/wmbd.ico"
 },
 "wmch": {
 "from": "https://wikimedia.ch/wp-content/themes/wikimedia/images/favicon.png",
