@@ -1,1 +1,214 @@
-{}
+{
+"af": {
+"from": "https://artandfeminism.org/wp-content/uploads/2020/11/cropped-favi-180x180.png",
+"src": "assets/logos/af.png"
+},
+"amical": {
+"from": "https://wikimedia.cat/wp-content/uploads/2013/07/cropped-Amical-Wikimedia-fons-blanc-petit-180x180.png",
+"src": "assets/logos/amical.png"
+},
+"blender": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Logo_Blender.svg/330px-Logo_Blender.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/blender.png"
+},
+"cc": {
+"from": "https://creativecommons.org/wp-content/themes/vocabulary-theme/vocabulary/favicon/apple-touch-icon.png",
+"src": "assets/logos/cc.png"
+},
+"cis-a2k": {
+"from": "https://icons.duckduckgo.com/ip3/cis-india.org.ico",
+"src": "assets/logos/cis-a2k.ico"
+},
+"framasoft": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Framasoft_Logo.svg/330px-Framasoft_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/framasoft.png"
+},
+"fsfe": {
+"from": "https://fsfe.org/graphics/touch-icon.png",
+"src": "assets/logos/fsfe.png"
+},
+"fsmi": {
+"from": "https://fsmi.in/sites/default/files/logo3_0%5B1%5D_0.png",
+"src": "assets/logos/fsmi.png"
+},
+"fsmk": {
+"from": "https://fsmk.org/images/favicon.ico",
+"src": "assets/logos/fsmk.ico"
+},
+"g0v": {
+"from": "https://g0v.tw/assets/g0v.ico",
+"src": "assets/logos/g0v.ico"
+},
+"hasgeek": {
+"from": "https://hasgeek.com/static/img/hasgeek-icon-any-180x180.png",
+"src": "assets/logos/hasgeek.png"
+},
+"hot": {
+"from": "https://www.hotosm.org/static/images/apple-touch-icon.079fc1754bf8.png",
+"src": "assets/logos/hot.png"
+},
+"kde": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/KDE_logo_%282%29.svg/330px-KDE_logo_%282%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/kde.png"
+},
+"kibera": {
+"from": "https://mapkibera.org/img/favicon.ico",
+"src": "assets/logos/kibera.ico"
+},
+"mozilla": {
+"from": "https://assets.mofoprod.net/static/foundation_cms/_images/favicon.bb5d7d637881.png",
+"src": "assets/logos/mozilla.png"
+},
+"odia": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Odia_Wikimedians_User_Group.svg/330px-Odia_Wikimedians_User_Group.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/odia.png"
+},
+"okfn": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Open_Knowledge_Foundation_logo.svg/330px-Open_Knowledge_Foundation_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/okfn.png"
+},
+"osm-fr": {
+"from": "https://www.openstreetmap.fr/wp-content/uploads/2026/06/Logo-OSM-FR-2026-Seul-100x100-1.png",
+"src": "assets/logos/osm-fr.png"
+},
+"osm-in": {
+"from": "https://icons.duckduckgo.com/ip3/openstreetmap.in.ico",
+"src": "assets/logos/osm-in.ico"
+},
+"osmf": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Openstreetmap_logo.svg/330px-Openstreetmap_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/osmf.png"
+},
+"punjabi": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Punjabi_Wikimedians_User_Group_logo_-_variation_1.svg/330px-Punjabi_Wikimedians_User_Group_logo_-_variation_1.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/punjabi.png"
+},
+"sanchaya": {
+"from": "https://sanchaya.org/storage/2022/10/cropped-android-chrome-512x512-1-180x180.png",
+"src": "assets/logos/sanchaya.png"
+},
+"sfc": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Software_Freedom_Conservancy_logo.svg/330px-Software_Freedom_Conservancy_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/sfc.png"
+},
+"sflc-in": {
+"from": "https://sflc.in/wp-content/uploads/2022/01/cropped-download-1-180x180.png",
+"src": "assets/logos/sflc-in.png"
+},
+"smc": {
+"from": "https://icons.duckduckgo.com/ip3/smc.org.in.ico",
+"src": "assets/logos/smc.ico"
+},
+"swecha": {
+"from": "https://swecha.org/sites/default/files/swecha-logo-white.png",
+"src": "assets/logos/swecha.png"
+},
+"tdf": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/The_Document_Foundation_logo_%282026%29.svg/330px-The_Document_Foundation_logo_%282026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/tdf.png"
+},
+"ushahidi": {
+"from": "https://icons.duckduckgo.com/ip3/www.ushahidi.com.ico",
+"src": "assets/logos/ushahidi.ico"
+},
+"videolan": {
+"from": "https://images.videolan.org/images/favicon-192.png",
+"src": "assets/logos/videolan.png"
+},
+"wbwug": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Logo_of_West_Bengal_Wikimedians_User_Group.svg/330px-Logo_of_West_Bengal_Wikimedians_User_Group.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/wbwug.png"
+},
+"wmam": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Wikimedia_Armenia_logo.svg/330px-Wikimedia_Armenia_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/wmam.png"
+},
+"wmar": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Wikimedia_Argentina_logo_black.svg/330px-Wikimedia_Argentina_logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/wmar.png"
+},
+"wmat": {
+"from": "https://wikimedia.at/wp-content/uploads/cropped-768px-Wikimedia-logo-update-2016.svg_-180x180.png",
+"src": "assets/logos/wmat.png"
+},
+"wmau": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/WMAU_2017_vertical_logo_%28colour%29.svg/330px-WMAU_2017_vertical_logo_%28colour%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/wmau.png"
+},
+"wmch": {
+"from": "https://wikimedia.ch/wp-content/themes/wikimedia/images/favicon.png",
+"src": "assets/logos/wmch.png"
+},
+"wmcl": {
+"from": "https://wikimedia.cl/wp-content/uploads/2019/07/cropped-512wikimedia-180x180.png",
+"src": "assets/logos/wmcl.png"
+},
+"wmde": {
+"from": "https://www.wikimedia.de/wp-content/uploads/2021/09/cropped-Favicon-180x180.png",
+"src": "assets/logos/wmde.png"
+},
+"wmes": {
+"from": "https://wikimedia.es/wp-content/uploads/2023/08/cropped-Wikimedia_Horizontal_Negro-180x180.png",
+"src": "assets/logos/wmes.png"
+},
+"wmf": {
+"from": "https://wikimediafoundation.org/wp-content/uploads/2018/05/cropped-wikimedia-logo_black-svg-2.png?w=180",
+"src": "assets/logos/wmf.png"
+},
+"wmfr": {
+"from": "https://www.wikimedia.fr/wp-content/uploads/2017/04/favicon-3.png",
+"src": "assets/logos/wmfr.png"
+},
+"wmhk": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Wikimedia_Hong_Kong_logo.svg/330px-Wikimedia_Hong_Kong_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/wmhk.png"
+},
+"wmid": {
+"from": "https://wikimedia.or.id/Logo_WMID.png",
+"src": "assets/logos/wmid.png"
+},
+"wmil": {
+"from": "https://wikimedia.org.il/wp-content/uploads/2025/09/cropped-just-icon-scaled-1-180x180.png",
+"src": "assets/logos/wmil.png"
+},
+"wmit": {
+"from": "https://www.wikimedia.it/wp-content/uploads/2023/06/Wikimediaitalia-logo-1.png",
+"src": "assets/logos/wmit.png"
+},
+"wmkr": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Wikimedians_of_Korea.svg/330px-Wikimedians_of_Korea.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/wmkr.png"
+},
+"wmmx": {
+"from": "https://mx.wikimedia.org/static/favicon/wmf.ico",
+"src": "assets/logos/wmmx.ico"
+},
+"wmnl": {
+"from": "https://www.wikimedia.nl/wp-content/uploads/2021/06/cropped-Wikimedia-logo-180x180.png",
+"src": "assets/logos/wmnl.png"
+},
+"wmpl": {
+"from": "https://wikimedia.pl/wp-content/uploads/2022/05/cropped-favicon-180x180.png",
+"src": "assets/logos/wmpl.png"
+},
+"wmse": {
+"from": "https://wikimedia.se/wp-content/uploads/2019/05/favicon-512x513-300x300.png",
+"src": "assets/logos/wmse.png"
+},
+"wmtw": {
+"from": "https://meta.wikimedia.org/static/favicon/community.ico",
+"src": "assets/logos/wmtw.ico"
+},
+"wmua": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Wikimedia-UA-logo.svg/330px-Wikimedia-UA-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/wmua.png"
+},
+"wmuk": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Wikimedia_UK_logo.svg/330px-Wikimedia_UK_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/wmuk.png"
+},
+"wmza": {
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/WikimediaZALogo.svg/330px-WikimediaZALogo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/wmza.png"
+}
+}
